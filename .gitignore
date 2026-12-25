@@ -34,6 +34,8 @@ tokens.json
 cookies.json
 *.cookies.json
 .tokens/
+*.pem
+*.key
 
 # --- Local configuration --------------------------------------------------
 # The real config lives in the platformdirs user directory; ignore a local copy.
