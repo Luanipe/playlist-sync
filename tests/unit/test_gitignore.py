@@ -20,6 +20,8 @@ REQUIRED_PATTERNS = {
     "*.token",
     "tokens.json",
     "cookies.json",
+    "*.pem",
+    "*.key",
     "browser-profile/",
     "reports/",
     "tests/fixtures/private/",
